@@ -1,0 +1,64 @@
+{
+  "type": "causal-cards",
+  "title": "两条因果链对照",
+  "eyebrow": "双链对照 · 因果解析",
+  "width": 1200,
+  "chains": [
+    {
+      "title": "链A",
+      "start_type": "思想起点",
+      "start_tone": "input",
+      "nodes": [
+        {
+          "label": "传统医学现代化",
+          "tone": "input"
+        },
+        {
+          "label": "古籍线索",
+          "tone": "process"
+        },
+        {
+          "label": "实验筛选验证",
+          "tone": "process"
+        },
+        {
+          "label": "青蒿素发现",
+          "tone": "result"
+        }
+      ],
+      "edges": [
+        "因为有古籍记载",
+        "所以据此筛选",
+        "所以得以发现"
+      ]
+    },
+    {
+      "title": "链B",
+      "start_type": "障碍起点",
+      "start_tone": "obstacle",
+      "nodes": [
+        {
+          "label": "传统药物耐药",
+          "tone": "obstacle"
+        },
+        {
+          "label": "高温破坏活性成分",
+          "tone": "cost"
+        },
+        {
+          "label": "低温乙醚提取",
+          "tone": "process"
+        },
+        {
+          "label": "青蒿素成功分离",
+          "tone": "result"
+        }
+      ],
+      "edges": [
+        "因为耐药",
+        "所以改低温",
+        "所以成功分离"
+      ]
+    }
+  ]
+}
