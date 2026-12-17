@@ -1,0 +1,33 @@
+{
+  "type": "timeline",
+  "title": "青蒿素的发现历程",
+  "eyebrow": "抗疟研究逻辑 · 时间推进",
+  "width": 1200,
+  "items": [
+    {
+      "label": "1967年",
+      "text": "“523项目”启动",
+      "tone": "input"
+    },
+    {
+      "label": "耐药性",
+      "text": "氯喹疗效下降，成为核心难题",
+      "tone": "obstacle"
+    },
+    {
+      "label": "提出问题",
+      "text": "天然抗疟成分是否存在",
+      "tone": "process"
+    },
+    {
+      "label": "190余次",
+      "text": "提取失败，活性成分被高温破坏",
+      "tone": "cost"
+    },
+    {
+      "label": "低温乙醚",
+      "text": "提取成功，青蒿素获得验证",
+      "tone": "result"
+    }
+  ]
+}
